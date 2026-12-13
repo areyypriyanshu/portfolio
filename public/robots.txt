@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://areyypriyanshu.tech/sitemap.xml
+Sitemap: https://areyypriyanshu.runs-on.dev/sitemap.xml

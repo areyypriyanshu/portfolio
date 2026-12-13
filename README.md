@@ -57,20 +57,25 @@ Credit line is in the site footer; keep it.
 
 Replace the files to update; keep the same filenames.
 
-## Domain: areyypriyanshu.tech
+## Domain: areyypriyanshu.runs-on.dev
 
-Chosen 13 Dec 2026, available at get.tech as a standard name. Claim it free
-for 1 year via the GitHub Student Developer Pack:
-https://get.tech/github-student-developer-pack — search `areyypriyanshu`,
-add to cart, verify the GitHub account at checkout so the sponsored year
-applies (retail price shown before verification is not what a verified
-student pays). Renewal shown as $29.99/year from Nov 2027; get.tech pages
-contradict each other on auto-renew, so screenshot the checkout terms and
-set a reminder for Oct 2027.
-
-Canonical references already point at `https://areyypriyanshu.tech` in
+Claimed 13 Dec 2026 on runs-on.dev (free developer subdomain registry,
+no card). It currently serves the default GitHub profile card. Canonical
+references already point at `https://areyypriyanshu.runs-on.dev` in
 `astro.config.mjs`, `src/layouts/Layout.astro` and `public/robots.txt`.
-Do not share the URL until the domain is claimed and DNS is live.
+
+To go live:
+1. Deploy to Cloudflare Pages (below) and note the `*.pages.dev` subdomain.
+2. In the Pages project settings, add custom domain
+   `areyypriyanshu.runs-on.dev`.
+3. At https://runs-on.dev/manage, set the record for `areyypriyanshu` to
+   CNAME pointing at that `*.pages.dev` hostname (no trailing dot).
+4. Wait for DNS + certificate, then verify https://areyypriyanshu.runs-on.dev
+
+Note: this is a free subdomain, not an owned domain. Names can be
+reclaimed if dormant. areyypriyanshu.tech was available via the GitHub
+Student Pack as a future owned-domain upgrade; switching canonical URLs
+is a three-file change.
 
 ## Deploy on Cloudflare Pages
 
