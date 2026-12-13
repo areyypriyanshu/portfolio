@@ -108,7 +108,7 @@ export const projects: Project[] = [
       'AI travel planner that turns trip details into a personalised itinerary with stays, activities, a budget estimate and a day-by-day plan.',
     role: 'Solo build, final-year agentic AI project.',
     proof: 'Live at planmytrip.dpdns.org, with a multi-agent planning pipeline.',
-    stack: ['Flask', 'HTML/CSS/JS', 'Clerk auth', 'Groq / OpenRouter', 'Docker'],
+    stack: ['Flask', 'HTML/CSS/JS', 'Clerk auth', 'Gemini API', 'Cloudflare Pages', 'Render'],
     links: [
       { label: 'Live site', href: 'https://planmytrip.dpdns.org' },
       { label: 'GitHub', href: 'https://github.com/areyypriyanshu/plan-my-trip' },
