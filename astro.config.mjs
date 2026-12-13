@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // Change `site` to the real domain before deploying (see README).
 export default defineConfig({
-  site: 'https://priyanshu-mandal.pages.dev',
+  site: 'https://areyypriyanshu.tech',
   vite: {
     plugins: [tailwindcss()],
   },

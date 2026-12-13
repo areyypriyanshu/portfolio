@@ -57,14 +57,20 @@ Credit line is in the site footer; keep it.
 
 Replace the files to update; keep the same filenames.
 
-## Change the domain before deploying
+## Domain: areyypriyanshu.tech
 
-The canonical URL is a placeholder. Before going live, replace
-`https://priyanshu-mandal.pages.dev` with the real domain in:
+Chosen 13 Dec 2026, available at get.tech as a standard name. Claim it free
+for 1 year via the GitHub Student Developer Pack:
+https://get.tech/github-student-developer-pack — search `areyypriyanshu`,
+add to cart, verify the GitHub account at checkout so the sponsored year
+applies (retail price shown before verification is not what a verified
+student pays). Renewal shown as $29.99/year from Nov 2027; get.tech pages
+contradict each other on auto-renew, so screenshot the checkout terms and
+set a reminder for Oct 2027.
 
-1. `astro.config.mjs` (`site`)
-2. `src/layouts/Layout.astro` (`site` constant, used for canonical + Open Graph)
-3. `public/robots.txt` (sitemap line)
+Canonical references already point at `https://areyypriyanshu.tech` in
+`astro.config.mjs`, `src/layouts/Layout.astro` and `public/robots.txt`.
+Do not share the URL until the domain is claimed and DNS is live.
 
 ## Deploy on Cloudflare Pages
 
