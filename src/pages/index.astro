@@ -1,0 +1,619 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { projects } from '../data/projects';
+
+const email = 'priyanshumandal63@gmail.com';
+const github = 'https://github.com/areyypriyanshu';
+const linkedin = 'https://www.linkedin.com/in/areyypriyanshu';
+
+const navItems = [
+  { label: 'Projects', href: '#projects' },
+  { label: 'Testing', href: '#testing' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'About', href: '#about' },
+  { label: 'Contact', href: '#contact' },
+];
+
+const proofTiles = [
+  { num: '1', label: 'live product', sub: 'trackmyxpense.in, shipped and in use' },
+  { num: '91.6%', label: 'test coverage', sub: 'Smart Print Network, per repo README' },
+  { num: '8.19', label: 'B.Tech CGPA', sub: 'Information Technology, graduating 2027' },
+  { num: '4', label: 'languages', sub: 'English, Hindi, Marathi, Bengali' },
+];
+
+const testSteps = [
+  {
+    title: 'Requirement analysis',
+    body: 'Read the requirement like a user first, then like a tester. What should happen, what should never happen, and where is it ambiguous?',
+  },
+  {
+    title: 'Test-case design',
+    body: 'Boundary values and equivalence classes, positive and negative cases, written before I start tapping through the app.',
+  },
+  {
+    title: 'Functional, regression, smoke',
+    body: 'Full functional passes on new features, regression on what changed nearby, smoke checks before anything ships.',
+  },
+  {
+    title: 'Defect reporting',
+    body: 'Steps to reproduce, expected vs actual, severity, evidence. A bug report a developer can act on without asking me anything.',
+  },
+  {
+    title: 'Retest and close',
+    body: 'Verify the fix, check the neighbours it might have broken, then close with evidence, not hope.',
+  },
+];
+
+const skillGroups = [
+  {
+    title: 'Testing',
+    skills: ['Manual Testing', 'Test Case Design', 'STLC / SDLC', 'Functional / Regression / Smoke', 'Requirement Analysis'],
+  },
+  {
+    title: 'Languages',
+    skills: ['Java', 'Kotlin', 'JavaScript', 'C / C++'],
+  },
+  {
+    title: 'Build',
+    skills: ['React', 'Node.js', 'HTML5 / CSS3', 'Jetpack Compose', 'Firebase (Firestore / Auth / Storage)'],
+  },
+  {
+    title: 'Tools & infra',
+    skills: ['Git / GitHub', 'Docker', 'CI/CD', 'Linux', 'Nginx', 'MVVM', 'OOP', 'DSA'],
+  },
+];
+
+const timeline = [
+  {
+    when: 'Jun – Jul 2023',
+    title: 'Web Development Intern',
+    where: 'Lotus Educare Academy (LEDAC), Navi Mumbai',
+    body: 'Six-week internship building web pages with HTML, CSS and JavaScript, checking layouts, links and interactive elements in the browser, and debugging by reproducing, isolating and re-verifying fixes.',
+  },
+  {
+    when: '2024 – 2027',
+    title: 'B.Tech, Information Technology',
+    where: 'Bharati Vidyapeeth Deemed to be University, Navi Mumbai',
+    body: 'CGPA 8.19 / 10. Final year, graduating 2027.',
+  },
+  {
+    when: '2021 – 2024',
+    title: 'Diploma in Information Technology',
+    where: 'Maharashtra State Board of Technical Education',
+    body: '71.56%.',
+  },
+  {
+    when: 'Sep 2025',
+    title: 'Linux Workshop',
+    where: 'Department of Information Technology, Bharati Vidyapeeth',
+    body: 'Hands-on workshop on Linux systems and administration.',
+  },
+];
+---
+
+<Layout>
+  <header class="site-nav">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-2 sm:px-6">
+      <a href="#top" class="flex min-h-[44px] items-center gap-2.5 font-bold tracking-tight text-ink">
+        <span
+          aria-hidden="true"
+          class="flex h-9 w-9 items-center justify-center rounded-[0.6rem] bg-accent font-serif text-lg font-bold text-accent-ink"
+          >P</span
+        >
+        <span class="hidden xs:inline sm:inline">Priyanshu Mandal</span>
+        <span class="sm:hidden">Priyanshu</span>
+      </a>
+      <nav aria-label="Sections" class="hidden items-center gap-0.5 md:flex">
+        {
+          navItems.map((item) => (
+            <a class="nav-link" href={item.href} data-spy={item.href.slice(1)}>
+              {item.label}
+            </a>
+          ))
+        }
+      </nav>
+      <div class="flex items-center gap-2">
+        <button
+          id="theme-toggle"
+          type="button"
+          class="btn btn-ghost btn-small !px-3.5"
+          aria-label="Switch colour theme"
+          aria-pressed="false"
+        >
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span class="hidden sm:inline" id="theme-label">Dark</span>
+        </button>
+        <a class="btn btn-primary btn-small" href="/resume-qa.pdf" download="Priyanshu-Mandal-QA-Resume.pdf">
+          Resume
+        </a>
+      </div>
+    </div>
+    <nav aria-label="Sections" class="flex items-center gap-0.5 overflow-x-auto px-3 pb-2 md:hidden">
+      {
+        navItems.map((item) => (
+          <a class="nav-link whitespace-nowrap" href={item.href} data-spy={item.href.slice(1)}>
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section id="top" class="hero">
+      <img
+        class="hero-bg"
+        src="/images/hero-bg.webp"
+        alt=""
+        aria-hidden="true"
+        width="1440"
+        height="810"
+        fetchpriority="high"
+      />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="mx-auto max-w-6xl px-4 pb-16 pt-14 sm:px-6 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
+        <div class="mx-auto max-w-3xl text-center">
+          <p class="eyebrow">Priyanshu Mandal · Chembur, Mumbai</p>
+          <h1
+            class="mt-4 text-[2.35rem] font-extrabold leading-[1.08] tracking-tight sm:text-6xl lg:text-[4.2rem]"
+          >
+            QA tester who builds the apps he breaks.
+          </h1>
+          <p class="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#33403b] sm:text-xl">
+            Manual testing, test-case design and regression testing, backed by shipped Android and
+            web products I built and verified by hand. Graduating 2027.
+          </p>
+          <p class="mt-4 font-mono text-[0.85rem] font-semibold uppercase tracking-[0.08em] text-[#8f3f1c]">
+            Open to QA / manual testing roles · Mumbai on-site or remote · willing to relocate
+          </p>
+          <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="/resume-qa.pdf" download="Priyanshu-Mandal-QA-Resume.pdf">
+              Download resume
+            </a>
+          </div>
+          <p class="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[0.95rem]">
+            <a class="text-link !text-[#0d6a5f]" href={github} target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="text-link !text-[#0d6a5f]" href={linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="text-link !text-[#0d6a5f]" href={`mailto:${email}`}>{email}</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROOF BENTO ================= -->
+    <section aria-label="Highlights" class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="reveal -mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        {
+          proofTiles.map((tile) => (
+            <div class="bento-tile">
+              <p class="bento-num">{tile.num}</p>
+              <p class="mt-1 font-semibold text-ink">{tile.label}</p>
+              <p class="mt-0.5 text-sm leading-snug text-muted">{tile.sub}</p>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="mx-auto max-w-6xl px-4 pb-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="projects-heading">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="projects-heading" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          Built, shipped, and tested by hand
+        </h2>
+        <p class="mt-3 text-muted">
+          Four main projects. Each one opens into a short case study: the problem, my role, the
+          hard part, and how I tested it.
+        </p>
+      </div>
+
+      <div class="mt-9 grid gap-5 lg:grid-cols-2">
+        {
+          projects.map((project) => (
+            <article class="card reveal flex flex-col overflow-hidden" id={project.id}>
+              {
+                project.gallery ? (
+                  <div class="flex items-end justify-center gap-3 border-b border-line bg-[linear-gradient(160deg,var(--surface-2),var(--accent-soft))] px-4 pt-6 sm:gap-4">
+                    {project.gallery.map((shot, i) => (
+                      <img
+                        src={shot.src}
+                        alt={shot.alt}
+                        width="401"
+                        height="900"
+                        loading="lazy"
+                        class={`w-auto rounded-t-[1.1rem] border border-b-0 border-line shadow-[var(--shadow)] ${
+                          i === 1 ? 'h-60 sm:h-72' : 'hidden h-52 min-[420px]:block sm:h-64'
+                        }`}
+                      />
+                    ))}
+                  </div>
+                ) : (
+                  <img
+                    src={project.image}
+                    alt={project.imageAlt}
+                    width="1280"
+                    height="800"
+                    loading="lazy"
+                    class="aspect-[16/10] w-full border-b border-line object-cover"
+                  />
+                )
+              }
+              <div class="flex flex-1 flex-col p-5 sm:p-6">
+                <h3 class="text-[1.45rem] font-bold tracking-tight">{project.name}</h3>
+                <p class="mt-1.5 leading-relaxed text-muted">{project.tagline}</p>
+                <p class="mt-3 text-sm font-semibold text-ink">{project.role}</p>
+                <p class="mt-1 text-sm text-muted">
+                  <span class="font-mono text-[0.78rem] font-semibold uppercase tracking-[0.1em] text-rust">Proof&nbsp;</span>
+                  {project.proof}
+                </p>
+                <ul class="mt-4 flex flex-wrap gap-1.5" aria-label={`${project.name} tech stack`}>
+                  {project.stack.map((tech) => (
+                    <li class="chip">{tech}</li>
+                  ))}
+                </ul>
+                <div class="mt-5 flex flex-wrap items-center gap-2.5">
+                  {project.links.map((link) => (
+                    <a
+                      class="btn btn-ghost btn-small"
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {link.label}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  ))}
+                  {project.links.length === 0 && (
+                    <span class="chip !py-1.5">Self-hosted · demo on request</span>
+                  )}
+                  {project.id === 'smart-print-network' && (
+                    <span class="chip !py-1.5">Demo on request</span>
+                  )}
+                </div>
+                <details class="case mt-4">
+                  <summary>
+                    <span>Case study</span>
+                    <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </summary>
+                  <div class="case-body">
+                    {project.caseStudy.map((part) => (
+                      <>
+                        <h4>{part.heading}</h4>
+                        <p>{part.body}</p>
+                      </>
+                    ))}
+                  </div>
+                </details>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+
+      <div class="reveal mt-6 grid gap-3 sm:grid-cols-2">
+        <div class="bento-tile">
+          <p class="font-mono text-[0.78rem] font-semibold uppercase tracking-[0.12em] text-rust">Also built</p>
+          <h3 class="mt-1.5 font-bold">Personal Home Server</h3>
+          <p class="mt-1 text-sm leading-relaxed text-muted">
+            A notebook turned into a 24/7 Linux server: Ubuntu, CasaOS, Nginx reverse proxy,
+            Cloudflare Tunnels, Bash automation for deployment and backups, and a Telegram bot for
+            remote monitoring and control.
+          </p>
+        </div>
+        <div class="bento-tile">
+          <p class="font-mono text-[0.78rem] font-semibold uppercase tracking-[0.12em] text-rust">Also built</p>
+          <h3 class="mt-1.5 font-bold">Local LLM Experiments</h3>
+          <p class="mt-1 text-sm leading-relaxed text-muted">
+            Open-weight models like Qwen and Gemma running locally through LM Studio, and a
+            ~0.8B-parameter model running directly on a phone. Privacy-first AI, no cloud
+            dependency.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW I TEST ================= -->
+    <section id="testing" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="testing-heading">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow">How I test</p>
+        <h2 id="testing-heading" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          I test like a real user, then like an adversary
+        </h2>
+        <p class="mt-3 text-muted">
+          Building software taught me where defects hide. Testing is how I go looking for them on
+          purpose, before your users find them by accident.
+        </p>
+      </div>
+
+      <ol class="mt-9 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        {
+          testSteps.map((step, i) => (
+            <li class="bento-tile reveal">
+              <p class="font-mono text-sm font-bold text-accent">{String(i + 1).padStart(2, '0')}</p>
+              <h3 class="mt-1.5 font-bold leading-snug">{step.title}</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-muted">{step.body}</p>
+            </li>
+          ))
+        }
+      </ol>
+
+      <div class="reveal card mt-5 p-5 sm:p-6">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 class="text-lg font-bold">Sample bug report, from my own app</h3>
+          <span class="chip">TrackMyXpense</span>
+        </div>
+        <p class="mt-1.5 text-sm text-muted">
+          Real defect, found and fixed during development. This is the format I write in.
+        </p>
+        <details class="case mt-3">
+          <summary>
+            <span>Budget reminder stops firing after the budget is crossed</span>
+            <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </summary>
+          <div class="case-body">
+            <dl class="grid gap-x-8 gap-y-3 sm:grid-cols-2">
+              <div>
+                <dt class="font-bold text-ink">Severity</dt>
+                <dd>High. The warning fails exactly when the user needs it most.</dd>
+              </div>
+              <div>
+                <dt class="font-bold text-ink">Status</dt>
+                <dd>Fixed and retested. Reminders now fire in real time.</dd>
+              </div>
+              <div class="sm:col-span-2">
+                <dt class="font-bold text-ink">Steps to reproduce</dt>
+                <dd>
+                  1. Set a monthly budget. 2. Add expenses until spending approaches the limit and
+                  confirm the reminder fires. 3. Add one more expense that crosses the budget.
+                  4. Add another expense and watch for a reminder.
+                </dd>
+              </div>
+              <div>
+                <dt class="font-bold text-ink">Expected</dt>
+                <dd>A reminder fires as spending approaches the budget, and again when it crosses.</dd>
+              </div>
+              <div>
+                <dt class="font-bold text-ink">Actual</dt>
+                <dd>Once spending passed the budget, reminders stopped firing entirely.</dd>
+              </div>
+            </dl>
+          </div>
+        </details>
+        <p class="mt-4 border-l-[3px] border-accent pl-4 font-medium text-ink">
+          I use AI agents to widen test coverage, then verify every case by hand.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="skills-heading">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-heading" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          What I actually use
+        </h2>
+        <p class="mt-3 text-muted">
+          No percentage bars, no logo wall. Every skill here is traceable to a project above or to
+          the testing work in the previous section.
+        </p>
+      </div>
+      <div class="mt-9 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          skillGroups.map((group) => (
+            <div class="bento-tile reveal">
+              <h3 class="font-bold">{group.title}</h3>
+              <ul class="mt-3 flex flex-wrap gap-1.5">
+                {group.skills.map((skill) => (
+                  <li class="chip">{skill}</li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & EDUCATION ================= -->
+    <section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="timeline-heading">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow">Experience & education</p>
+        <h2 id="timeline-heading" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          The short version
+        </h2>
+      </div>
+      <ol class="mt-9 space-y-0">
+        {
+          timeline.map((item) => (
+            <li class="reveal grid gap-1 border-t border-line py-5 sm:grid-cols-[11rem_1fr] sm:gap-6">
+              <p class="font-mono text-sm font-semibold text-rust">{item.when}</p>
+              <div>
+                <h3 class="font-bold">
+                  {item.title} <span class="font-medium text-muted">· {item.where}</span>
+                </h3>
+                <p class="mt-1 max-w-2xl text-muted">{item.body}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="about-heading">
+      <div class="reveal max-w-2xl">
+        <p class="eyebrow">About</p>
+        <h2 id="about-heading" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          Builder first, tester by conviction
+        </h2>
+        <div class="mt-4 space-y-4 text-lg leading-relaxed text-muted">
+          <p>
+            I am Priyanshu, a final-year IT student in Chembur, Mumbai. I build Android and web
+            products end to end, then test them the way a demanding user would, because shipping
+            something broken teaches you faster than any textbook.
+          </p>
+          <p>
+            Outside the projects above, I run my own home server, experiment with local LLMs and
+            on-device models, and care about privacy-first software that works without phoning
+            home. I speak English, Hindi, Marathi and Bengali, which helps when testing for real
+            Indian users.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="mx-auto max-w-6xl px-4 pb-16 pt-16 sm:px-6 sm:pb-20 sm:pt-20" aria-labelledby="contact-heading">
+      <div class="contact-strip reveal rounded-[1.4rem] border border-line shadow-[var(--shadow)]">
+        <img
+          class="strip-bg"
+          src="/images/contact-bg.webp"
+          alt=""
+          aria-hidden="true"
+          width="1440"
+          height="810"
+          loading="lazy"
+        />
+        <div class="strip-scrim" aria-hidden="true"></div>
+        <div class="ml-auto max-w-2xl p-6 sm:p-10">
+          <p class="eyebrow !text-[#8f3f1c]">Contact</p>
+          <h2 id="contact-heading" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+            Let&rsquo;s talk about your next release
+          </h2>
+          <p class="mt-3 text-lg leading-relaxed text-[#33403b]">
+            Open to QA / manual testing roles, Mumbai on-site or remote, willing to relocate. The
+            fastest way to reach me is email.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a class="btn btn-primary" href={`mailto:${email}`}>Email me</a>
+            <button class="btn btn-ghost" type="button" id="copy-email" data-email={email}>
+              Copy email
+            </button>
+            <span id="copy-feedback" class="text-sm font-semibold text-[#0d6a5f]" role="status" aria-live="polite"></span>
+          </div>
+          <p class="mt-5 font-mono text-[0.95rem] font-medium">{email}</p>
+          <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a class="text-link !text-[#0d6a5f]" href={github} target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="text-link !text-[#0d6a5f]" href={linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </p>
+          <div class="mt-7 flex flex-wrap items-center gap-3 border-t border-[#cbbd9c]/70 pt-6">
+            <a class="btn btn-ghost btn-small" href="/resume-qa.pdf" download="Priyanshu-Mandal-QA-Resume.pdf">
+              QA resume (PDF)
+            </a>
+            <a
+              class="text-link !text-[#0d6a5f] text-sm"
+              href="/resume-development.pdf"
+              download="Priyanshu-Mandal-Development-Resume.pdf"
+            >
+              Development resume (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-7 text-sm text-muted sm:px-6">
+      <p>Built with Astro, TypeScript and Tailwind CSS. Deployed on Cloudflare Pages.</p>
+      <p>
+        Background artwork by Dev Sethi (<a
+          class="text-link"
+          href="https://x.com/imsethidev/status/2127660017847590983"
+          target="_blank"
+          rel="noopener noreferrer">@imsethidev</a
+        >), from his Indian halftone backgrounds series.
+      </p>
+      <p>© 2026 Priyanshu Mandal · Chembur, Mumbai</p>
+    </div>
+  </footer>
+
+  <script>
+    // Theme toggle
+    const toggle = document.getElementById('theme-toggle');
+    const icon = document.getElementById('theme-icon');
+    const label = document.getElementById('theme-label');
+    function paintTheme() {
+      const dark = document.documentElement.dataset.theme === 'dark';
+      if (icon) icon.textContent = dark ? '☀' : '☾';
+      if (label) label.textContent = dark ? 'Light' : 'Dark';
+      toggle?.setAttribute('aria-pressed', String(dark));
+    }
+    paintTheme();
+    toggle?.addEventListener('click', () => {
+      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try {
+        localStorage.setItem('theme', next);
+      } catch (e) {}
+      paintTheme();
+    });
+
+    // Copy email with feedback
+    const copyBtn = document.getElementById('copy-email');
+    const feedback = document.getElementById('copy-feedback');
+    copyBtn?.addEventListener('click', async () => {
+      const address = copyBtn.getAttribute('data-email') || '';
+      try {
+        await navigator.clipboard.writeText(address);
+        if (feedback) feedback.textContent = 'Copied.';
+      } catch (e) {
+        if (feedback) feedback.textContent = address;
+      }
+      window.setTimeout(() => {
+        if (feedback) feedback.textContent = '';
+      }, 3000);
+    });
+
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Reveal on scroll
+    const revealEls = document.querySelectorAll('.reveal');
+    if (reduced || !('IntersectionObserver' in window)) {
+      revealEls.forEach((el) => el.classList.add('in'));
+    } else {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              io.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' },
+      );
+      revealEls.forEach((el) => io.observe(el));
+    }
+
+    // Scrollspy for nav
+    const spyLinks = document.querySelectorAll('[data-spy]');
+    const sections = ['projects', 'testing', 'skills', 'about', 'contact']
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+    if ('IntersectionObserver' in window && sections.length) {
+      const spy = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              spyLinks.forEach((link) => {
+                link.setAttribute(
+                  'aria-current',
+                  String(link.getAttribute('data-spy') === entry.target.id),
+                );
+              });
+            }
+          });
+        },
+        { rootMargin: '-35% 0px -55% 0px' },
+      );
+      sections.forEach((section) => section && spy.observe(section));
+    }
+  </script>
+</Layout>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="Plan My Trip screenshot placeholder">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="3.2" fill="#175e7a" opacity="0.28"/>
+    </pattern>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf6ec"/>
+      <stop offset="1" stop-color="#efe4cb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#wash)"/>
+  <rect width="1280" height="800" fill="url(#dots)"/>
+  <rect x="70" y="70" width="1140" height="660" rx="28" fill="none" stroke="#175e7a" stroke-width="3" stroke-dasharray="14 12" opacity="0.75"/>
+  <circle cx="640" cy="330" r="64" fill="none" stroke="#175e7a" stroke-width="5"/>
+  <path d="M596 330 l30 30 l58 -62" fill="none" stroke="#175e7a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="640" y="492" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#1d2422">Plan My Trip</text>
+  <text x="640" y="552" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="30" letter-spacing="3" fill="#46524d">FLASK · AGENTIC AI · LIVE</text>
+  <text x="640" y="626" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#175e7a">SCREENSHOT COMING SOON</text>
+</svg>
