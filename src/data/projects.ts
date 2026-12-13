@@ -80,8 +80,8 @@ export const projects: Project[] = [
     links: [
       { label: 'GitHub', href: 'https://github.com/areyypriyanshu/smart-printing-network' },
     ],
-    image: '/images/projects/smart-print-network.svg',
-    imageAlt: 'Smart Print Network screenshot placeholder',
+    image: '/images/projects/smart-print-network.webp',
+    imageAlt: 'Smart Print Network example quote comparing prices across three print shops',
     caseStudy: [
       {
         heading: 'The problem',
@@ -143,8 +143,8 @@ export const projects: Project[] = [
     proof: 'Role-based access enforced in Firebase Security Rules, verified role by role.',
     stack: ['Vanilla JS', 'Vite', 'Firebase Auth', 'Firestore', 'Storage', 'Nginx'],
     links: [],
-    image: '/images/projects/cloudlearn.svg',
-    imageAlt: 'CloudLearn screenshot placeholder',
+    image: '/images/projects/cloudlearn.webp',
+    imageAlt: 'CloudLearn landing page with student and professor sign-in options',
     caseStudy: [
       {
         heading: 'The problem',
