@@ -113,8 +113,8 @@ export const projects: Project[] = [
       { label: 'Live site', href: 'https://planmytrip.dpdns.org' },
       { label: 'GitHub', href: 'https://github.com/areyypriyanshu/plan-my-trip' },
     ],
-    image: '/images/projects/plan-my-trip.svg',
-    imageAlt: 'Plan My Trip screenshot placeholder',
+    image: '/images/projects/plan-my-trip.webp',
+    imageAlt: 'Plan My Trip landing page with the headline Plan smarter, Travel better and a Mumbai to Goa trip preview',
     caseStudy: [
       {
         heading: 'The problem',
