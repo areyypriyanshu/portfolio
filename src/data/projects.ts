@@ -122,7 +122,7 @@ export const projects: Project[] = [
       },
       {
         heading: 'My role',
-        body: 'Designed and built the agentic pipeline: a Travel Manager coordinates Accommodation, Activity and Budget agents, checks the result, re-plans if needed, and hands off to an Itinerary agent for the day-by-day plan. Flask backend, vanilla HTML, CSS and JavaScript frontend, Clerk authentication with server-side session verification, deployed with Docker behind a Cloudflare tunnel.',
+        body: 'Designed and built the agentic pipeline: a Travel Manager coordinates Accommodation, Activity and Budget agents, checks the result, re-plans if needed, and hands off to an Itinerary agent for the day-by-day plan. Flask backend, vanilla HTML, CSS and JavaScript frontend, Clerk authentication with server-side session verification, and Gemini for itinerary generation. The frontend runs on Cloudflare Pages and the Flask API on Render, so it stays live without my home server.',
       },
       {
         heading: 'A decision that mattered',

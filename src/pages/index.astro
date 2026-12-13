@@ -228,7 +228,9 @@ const timeline = [
                         height="900"
                         loading="lazy"
                         class={`w-auto rounded-t-[1.1rem] border border-b-0 border-line shadow-[var(--shadow)] ${
-                          i === 1 ? 'h-60 sm:h-72' : 'hidden h-52 min-[420px]:block sm:h-64'
+                          i === 1
+                            ? 'h-52 min-[420px]:h-60 sm:h-72'
+                            : 'h-44 min-[420px]:h-52 sm:h-64'
                         }`}
                       />
                     ))}
