@@ -102,8 +102,8 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'plan-my-trip',
-    name: 'Plan My Trip',
+    id: 'routeen',
+    name: 'Routeen',
     tagline:
       'AI travel planner that turns trip details into a personalised itinerary with stays, activities, a budget estimate and a day-by-day plan.',
     role: 'Solo build, final-year agentic AI project.',
@@ -113,12 +113,12 @@ export const projects: Project[] = [
       { label: 'Live site', href: 'https://planmytrip.dpdns.org' },
       { label: 'GitHub', href: 'https://github.com/areyypriyanshu/plan-my-trip' },
     ],
-    image: '/images/projects/plan-my-trip.webp',
-    imageAlt: 'Plan My Trip landing page with the headline Plan smarter, Travel better and a Mumbai to Goa trip preview',
+    image: '/images/projects/routeen.webp',
+    imageAlt: 'Routeen landing page with the headline Your route, thoughtfully planned over Indian halftone artwork of Varanasi ghats and a Mumbai to Goa route card',
     caseStudy: [
       {
         heading: 'The problem',
-        body: 'Planning a trip means juggling stays, activities and a budget across a dozen tabs, and the plan falls apart the moment one piece changes. Plan My Trip generates the whole itinerary in one pass, then re-plans when the pieces do not fit.',
+        body: 'Planning a trip means juggling stays, activities and a budget across a dozen tabs, and the plan falls apart the moment one piece changes. Routeen generates the whole itinerary in one pass, then re-plans when the pieces do not fit.',
       },
       {
         heading: 'My role',
