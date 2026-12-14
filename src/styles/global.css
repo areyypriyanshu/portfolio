@@ -355,3 +355,15 @@ details.case[open] > summary .chev {
   background: #0d6a5f;
   color: #fff;
 }
+
+/* Report-a-bug button hidden state (scrolling down) */
+.bug-btn-hidden {
+  transform: translateY(160%);
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  #report-bug {
+    transition: none;
+  }
+}

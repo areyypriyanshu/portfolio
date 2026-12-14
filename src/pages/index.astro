@@ -550,8 +550,9 @@ const timeline = [
       </div>
     </section>
     <a
+      id="report-bug"
       href={bugReportHref}
-      class="group fixed right-4 bottom-4 z-40 inline-flex items-center gap-2 rounded-full bg-[#0d6a5f] px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#0a574e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0d6a5f] sm:right-6 sm:bottom-6"
+      class="group fixed right-4 bottom-4 z-40 inline-flex items-center gap-2 rounded-full bg-[#0d6a5f] px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-0.5 hover:bg-[#0a574e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0d6a5f] sm:right-6 sm:bottom-6"
       aria-label="Found a bug on this site? Report it by email"
     >
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4.5 w-4.5 shrink-0 transition group-hover:rotate-12">
@@ -588,6 +589,32 @@ const timeline = [
   </footer>
 
   <script>
+    // Report-a-bug button: hide while scrolling down, show on scroll up / near top
+    const bugBtn = document.getElementById('report-bug');
+    if (bugBtn) {
+      let lastY = window.scrollY;
+      let ticking = false;
+      const updateBugBtn = () => {
+        const y = window.scrollY;
+        const hide = y > 140 && y > lastY + 4;
+        const show = y <= 140 || y < lastY - 4;
+        if (hide) bugBtn.classList.add('bug-btn-hidden');
+        else if (show) bugBtn.classList.remove('bug-btn-hidden');
+        lastY = y;
+        ticking = false;
+      };
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (!ticking) {
+            ticking = true;
+            requestAnimationFrame(updateBugBtn);
+          }
+        },
+        { passive: true },
+      );
+    }
+
     // Theme toggle
     const toggle = document.getElementById('theme-toggle');
     const icon = document.getElementById('theme-icon');
