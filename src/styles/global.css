@@ -367,3 +367,27 @@ details.case[open] > summary .chev {
     transition: none;
   }
 }
+
+/* Halftone signature details */
+.halftone-divider {
+  height: 16px;
+  margin-top: 3.5rem;
+  background-image:
+    radial-gradient(circle, rgb(13 106 95 / 0.55) 1.6px, transparent 1.7px),
+    radial-gradient(circle, rgb(176 84 44 / 0.45) 1.6px, transparent 1.7px);
+  background-size: 14px 8px, 14px 8px;
+  background-position: 0 0, 7px 8px;
+  -webkit-mask-image: linear-gradient(to right, transparent, black 18%, black 82%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 18%, black 82%, transparent);
+}
+.qa-stamp {
+  width: 92px;
+  height: 92px;
+  flex-shrink: 0;
+  color: rgb(13 106 95 / 0.75);
+  transform: rotate(-8deg);
+  align-self: flex-start;
+}
+@media (min-width: 640px) {
+  .qa-stamp { align-self: center; }
+}

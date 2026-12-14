@@ -350,6 +350,7 @@ const timeline = [
     </section>
 
     <!-- ================= HOW I TEST ================= -->
+    <div class="mx-auto max-w-6xl px-4 sm:px-6" aria-hidden="true"><div class="halftone-divider"></div></div>
     <section id="testing" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="testing-heading">
       <div class="reveal max-w-2xl">
         <p class="eyebrow">How I test</p>
@@ -425,6 +426,7 @@ const timeline = [
     </section>
 
     <!-- ================= SKILLS ================= -->
+    <div class="mx-auto max-w-6xl px-4 sm:px-6" aria-hidden="true"><div class="halftone-divider"></div></div>
     <section id="skills" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="skills-heading">
       <div class="reveal max-w-2xl">
         <p class="eyebrow">Skills</p>
@@ -453,6 +455,7 @@ const timeline = [
     </section>
 
     <!-- ================= EXPERIENCE & EDUCATION ================= -->
+    <div class="mx-auto max-w-6xl px-4 sm:px-6" aria-hidden="true"><div class="halftone-divider"></div></div>
     <section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="timeline-heading">
       <div class="reveal max-w-2xl">
         <p class="eyebrow">Experience & education</p>
@@ -478,6 +481,7 @@ const timeline = [
     </section>
 
     <!-- ================= ABOUT ================= -->
+    <div class="mx-auto max-w-6xl px-4 sm:px-6" aria-hidden="true"><div class="halftone-divider"></div></div>
     <section id="about" class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-20" aria-labelledby="about-heading">
       <div class="reveal max-w-2xl">
         <p class="eyebrow">About</p>
@@ -501,6 +505,7 @@ const timeline = [
     </section>
 
     <!-- ================= CONTACT ================= -->
+    <div class="mx-auto max-w-6xl px-4 sm:px-6" aria-hidden="true"><div class="halftone-divider"></div></div>
     <section id="contact" class="mx-auto max-w-6xl px-4 pb-16 pt-16 sm:px-6 sm:pb-20 sm:pt-20" aria-labelledby="contact-heading">
       <div class="contact-strip reveal rounded-[1.4rem] border border-line shadow-[var(--shadow)]">
         <img
@@ -574,7 +579,8 @@ const timeline = [
   </main>
 
   <footer class="border-t border-line">
-    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-7 text-sm text-muted sm:px-6">
+    <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-7 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <div class="flex flex-col gap-2">
       <p>Built with Astro, TypeScript and Tailwind CSS. Deployed on Cloudflare Pages.</p>
       <p>
         Background artwork by Dev Sethi (<a
@@ -584,7 +590,19 @@ const timeline = [
           rel="noopener noreferrer">@imsethidev</a
         >), from his Indian halftone backgrounds series.
       </p>
-      <p>© 2026 Priyanshu Mandal · Chembur, Mumbai</p>
+        <p>© 2026 Priyanshu Mandal · Chembur, Mumbai</p>
+      </div>
+      <div class="qa-stamp" aria-hidden="true">
+        <svg viewBox="0 0 120 120" class="h-full w-full">
+          <defs><path id="stamp-circle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs>
+          <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="2.5" />
+          <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <text font-size="12.5" font-weight="700" letter-spacing="3.5" fill="currentColor" font-family="inherit">
+            <textPath href="#stamp-circle">TESTED · PASSED · QA ·</textPath>
+          </text>
+          <path d="M47 61 l9 9 l17 -19" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
     </div>
   </footer>
 
