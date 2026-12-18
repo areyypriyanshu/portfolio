@@ -30,8 +30,8 @@ export const projects: Project[] = [
     proof: 'Live product at trackmyxpense.in, with OCR receipt scanning and real-time budget alerts.',
     stack: ['Kotlin', 'Jetpack Compose', 'MVVM', 'Room', 'ML Kit OCR', 'UPI SMS sync'],
     links: [
-      { label: 'Live site', href: 'https://www.trackmyxpense.in' },
-      { label: 'GitHub', href: 'https://github.com/areyypriyanshu/expense-tracker' },
+      { label: 'TrackMyXpense live site', href: 'https://www.trackmyxpense.in' },
+      { label: 'TrackMyXpense on GitHub', href: 'https://github.com/areyypriyanshu/expense-tracker' },
     ],
     image: '/images/projects/trackmyxpense-1.webp',
     imageAlt:
@@ -78,7 +78,7 @@ export const projects: Project[] = [
     proof: '721 + 165 tests at 91.6% coverage, as reported in the repo README.',
     stack: ['React 19', 'FastAPI', 'PostgreSQL + PostGIS', 'MinIO', 'Docker', 'Clerk auth'],
     links: [
-      { label: 'GitHub', href: 'https://github.com/areyypriyanshu/smart-printing-network' },
+      { label: 'Smart Print Network on GitHub', href: 'https://github.com/areyypriyanshu/smart-printing-network' },
     ],
     image: '/images/projects/smart-print-network.webp',
     imageAlt: 'Smart Print Network example quote comparing prices across three print shops',
@@ -110,8 +110,8 @@ export const projects: Project[] = [
     proof: 'Live at planmytrip.dpdns.org, with a multi-agent planning pipeline.',
     stack: ['Flask', 'HTML/CSS/JS', 'Clerk auth', 'Gemini API', 'Cloudflare Pages', 'Render'],
     links: [
-      { label: 'Live site', href: 'https://planmytrip.dpdns.org' },
-      { label: 'GitHub', href: 'https://github.com/areyypriyanshu/plan-my-trip' },
+      { label: 'Routeen live site', href: 'https://planmytrip.dpdns.org' },
+      { label: 'Routeen on GitHub', href: 'https://github.com/areyypriyanshu/plan-my-trip' },
     ],
     image: '/images/projects/routeen.webp',
     imageAlt: 'Routeen landing page with the headline Your route, thoughtfully planned over Indian halftone artwork of Varanasi ghats and a Mumbai to Goa route card',
